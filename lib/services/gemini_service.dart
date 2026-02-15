@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:http/http.dart' as http;
 
 class GeminiService {
-  static const String _apiKey = "";
+  static const String _apiKey = "YOUR_API_KEY";
   static const String _baseUrl =
       "https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent";
 
@@ -35,3 +35,4 @@ class GeminiService {
     }
   }
 }
+
